@@ -10,4 +10,4 @@ Ce dépôt ne contient que les versions publiées de Mirro. Télécharge la dern
 
 Une fois installé, Mirro se met à jour tout seul : il cherche les nouvelles versions au démarrage, vérifie leur signature et les installe.
 
-Pour que ton téléphone ouvre la page avec le QR code, le port 7421 doit être ouvert sur le PC. Sur Fedora : `sudo firewall-cmd --permanent --add-port=7421/tcp && sudo firewall-cmd --reload`.
+Pour que ton téléphone ouvre la page avec le QR code, les ports 7421 (et 7443 pour le HTTPS) doivent être ouverts sur le PC. Sur Fedora : `sudo firewall-cmd --permanent --add-port=7421/tcp --add-port=7443/tcp && sudo firewall-cmd --reload`.
